@@ -833,3 +833,36 @@ body.dark-mode .theme-button {
     font-size: 25px;
   }
 }
+
+/* PÁGINA INDIVIDUAL DO PROJETO */
+
+.project-detail {
+  max-width: 850px;
+  margin: 70px auto;
+  padding-bottom: 60px;
+}
+
+.project-detail h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: var(--dark);
+  margin: 18px 0;
+}
+
+.project-detail h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: var(--dark);
+  margin: 40px 0 15px;
+}
+
+.project-detail p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.project-detail header {
+  margin-bottom: 40px;
+}

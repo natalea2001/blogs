@@ -77,9 +77,9 @@ document.querySelector('#app').innerHTML = `
   <div class="container">
 
     <div class="section-heading">
-      <span class="eyebrow">PUBLICAÇÕES</span>
-      <h2>Últimas publicações</h2>
-      <p>
+      <span class="eyebrow" data-i18n="articlesEyebrow">PUBLICAÇÕES</span>
+      <h2 data-i18n="articlesTitle">Últimas publicações</h2>
+      <p data-i18n="articlesDescription">
         Reflexões, estudos e conteúdos sobre Estatística
         e Ciência de Dados.
       </p>
@@ -180,7 +180,7 @@ document.querySelector('#app').innerHTML = `
               <span>Estatística</span>
               <span>Modelagem</span>
             </div>
-            <a href="#" class="project-link">Conhecer projeto ↗</a>
+            <a href="./projetos/beto-gar.html" class="project-link">Conhecer projeto ↗</a>
           </article>
 
           <article class="project-card">
@@ -316,7 +316,10 @@ aboutParagraph2: 'Tenho experiência com análise de dados e bioestatística, al
 contactEyebrow: 'VAMOS CONVERSAR?',
 contactTitle: 'Vamos transformar dados em novas possibilidades?',
 contactDescription: 'Estou aberta a oportunidades profissionais, projetos e conexões nas áreas de Estatística e Ciência de Dados.',
-contactButton: 'Entre em contato'
+contactButton: 'Entre em contato',
+articlesEyebrow: 'PUBLICAÇÕES',
+articlesTitle: 'Últimas publicações',
+articlesDescription: 'Reflexões, estudos e conteúdos sobre Estatística e Ciência de Dados.'
   },
 
   en: {
@@ -347,7 +350,10 @@ aboutParagraph2: 'I have experience in data analysis and biostatistics, as well 
 contactEyebrow: "LET'S TALK?",
 contactTitle: 'Shall we turn data into new possibilities?',
 contactDescription: 'I am open to professional opportunities, projects and connections in Statistics and Data Science.',
-contactButton: 'Get in touch'
+contactButton: 'Get in touch',
+articlesEyebrow: 'PUBLICATIONS',
+articlesTitle: 'Latest publications',
+articlesDescription: 'Insights, studies and content about Statistics and Data Science.'
 
   }
 
