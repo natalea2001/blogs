@@ -1,9 +1,17 @@
-import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
+import { defineConfig } from 'vite'
+import { resolve } from 'path'
+
 export default defineConfig({
   devtools: {
-    // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
+  },
+  build: {
+    rollupOptions: {
+      input: {
+        main: resolve(process.cwd(), 'index.html'),
+        betoGar: resolve(process.cwd(), 'projetos/beto-gar.html'),
+      },
+    },
   },
 })
