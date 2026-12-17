@@ -4,13 +4,12 @@ import './style.css'
 document.querySelector('#app').innerHTML = `
   <header class="header">
     <div class="container header-content">
-      <a href="#" class="logo">Natália<span>.</span></a>
+      <a href="#" class="logo">Natália Ernesto <span></span></a>
 
       <nav class="navigation">
         <a href="#inicio" data-i18n="navHome">Início</a>
         <a href="#artigos" data-i18n="navArticles" >Artigos</a>
         <a href="#projetos" data-i18n="navProjects" >Projetos</a>
-        <a href="#sobre" data-i18n="navAbout" >Sobre mim</a>
         <a href="#contato" data-i18n="navContact" >Contato</a>
       </nav>
 
@@ -29,17 +28,30 @@ document.querySelector('#app').innerHTML = `
     <section class="hero container" id="inicio">
       <div class="hero-content">
         <span class="eyebrow" data-i18n="heroEyebrow" >
-        ESTATÍSTICA · CIÊNCIA DE DADOS</span>
+        ESTATÍSTICA · CIÊNCIA DE DADOS · INTELIGÊNCIA ARTIFICIAL </span>
 
         <h1>
-  Explorando dados.<br />
-  <span>Revelando padrões.</span>
+  Sobre mim
+  <span> </span>
 </h1>
 
         <p class="hero-description">
-          Transformando dados em conhecimento por meio da
-          Estatística, da programação e da análise de dados.
+          Sou bacharela em Estatística pela Universidade Federal do Rio Grande do Norte (UFRN),
+           gosto de utilizar métodos estatísticos e ferramentas computacionais para investigar
+            problemas e transformar dados em informação. Também gosto de me aventurar no mundo da IA,
+            unindo minha criatividade aos recursos disponibilizados por essas ferramentas fantásticas. <br> 
+            Você vai encontrar alguns dos meus projetos mais legais por aqui :)
         </p>
+
+        <div class="skills">
+  <span>R</span>
+  <span>Python</span>
+  <span>SQL</span>
+  <span>Power BI</span>
+  <span>Machine Learning</span>
+  <span>Estatística</span>
+</div>
+
 
         <div class="hero-buttons">
           <a href="#projetos" class="button button-primary">
@@ -52,26 +64,17 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-circle circle-one"></div>
-        <div class="art-circle circle-two"></div>
-        <div class="art-circle circle-three"></div>
-        <div class="art-orbit orbit-one"></div>
-        <div class="art-orbit orbit-two"></div>
-        <div class="art-dot dot-one"></div>
-        <div class="art-dot dot-two"></div>
-        <div class="art-dot dot-three"></div>
-        <div class="art-dot dot-four"></div>
-      </div>
+      <div class="hero-art">
+  <img src="/minha-foto.jpg" alt="Minha foto de perfil">
+  <span class="decoration symbol-one">Σ</span>
+<span class="decoration symbol-two">μ</span>
+<span class="decoration symbol-three">β</span>
+<span class="decoration heart heart-one">♡</span>
+<span class="decoration heart heart-two">♥</span>
+<span class="decoration heart heart-three">♡</span>
+<span class="decoration heart heart-four">♥</span>
+</div>
     </section>
-
-    <section class="intro container">
-      <p>
-        Um espaço dedicado à análise de dados, e à investigação
-        estatística.
-      </p>
-    </section>
-
 
 <section class="articles-section" id="artigos">
   <div class="container">
@@ -203,76 +206,32 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </section>
+<section class="contact-section" id="contato">
+  <div class="container contact-content">
 
-    <section class="about-section" id="sobre">
-      <div class="container about-grid">
+    <span class="eyebrow" data-i18n="contactEyebrow">
+      VAMOS CONVERSAR?
+    </span>
 
-        <div class="about-decoration">
-          <div class="about-initials">NE</div>
-          <div class="about-decoration-text">
-            ESTATÍSTICA<br />
-            CIÊNCIA DE DADOS<br />
-            CONHECIMENTO
-          </div>
-        </div>
+    <a
+      href="mailto:nataliaernestodev@gmail.com"
+      class="button button-primary"
+      data-i18n="contactButton"
+    >
+      Entre em contato
+    </a>
 
-        <div class="about-content">
-          <span class="eyebrow" data-i18n="aboutEyebrow" >UM POUCO SOBRE MIM</span>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/nat%C3%A1lia-ernesto-952704293/" target="_blank" rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+      <a href="https://github.com/natalea2001" target="_blank" rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+    </div>
 
-          <h2 data-i18n="aboutTitle" >Dados, conhecimento e curiosidade.</h2>
-
-          <p data-i18n="aboutParagraph1">
-            Sou graduada em Estatística pela Universidade Federal
-            do Rio Grande do Norte (UFRN), com interesse em utilizar
-            métodos estatísticos e ferramentas computacionais para
-            investigar problemas e transformar dados em informação.
-          </p>
-
-          <p data-i18n="aboutParagraph2">
-            Tenho experiência com análise de dados e bioestatística,
-            além de conhecimentos em programação e modelagem
-            estatística. Busco aprofundar meus estudos em Ciência
-            de Dados, Machine Learning e séries temporais.
-          </p>
-
-          <div class="skills">
-            <span>R</span>
-            <span>Python</span>
-            <span>SQL</span>
-            <span>Power BI</span>
-            <span>Machine Learning</span>
-            <span>Estatística</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <section class="contact-section" id="contato">
-      <div class="container contact-content">
-        <span class="eyebrow" data-i18n="contactEyebrow" >VAMOS CONVERSAR?</span>
-
-        <h2 data-i18n="contactTitle">Vamos transformar dados em novas possibilidades?</h2>
-
-        <p data-i18n="contactDescription">
-          Estou aberta a oportunidades profissionais, projetos
-          e conexões nas áreas de Estatística e Ciência de Dados.
-        </p>
-
-        <a
-          href="mailto:seuemail@exemplo.com"
-          class="button button-primary"
-          data-i18n="contactButton"
-        >
-          Entre em contato
-        </a>
-
-        <div class="social-links">
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
-      </div>
-    </section>
+  </div>
+</section>
 
   </main>
 `
@@ -311,8 +270,8 @@ project3Title: 'Análise de dados epidemiológicos',
 project3Description: 'Investigação da associação entre fatores de exposição e ocorrência de câncer, utilizando análise descritiva e regressão logística.',
 aboutEyebrow: 'UM POUCO SOBRE MIM',
 aboutTitle: 'Dados, conhecimento e curiosidade.',
-aboutParagraph1: 'Sou graduada em Estatística pela Universidade Federal do Rio Grande do Norte (UFRN), com interesse em utilizar métodos estatísticos e ferramentas computacionais para investigar problemas e transformar dados em informação.',
-aboutParagraph2: 'Tenho experiência com análise de dados e bioestatística, além de conhecimentos em programação e modelagem estatística. Busco aprofundar meus estudos em Ciência de Dados, Machine Learning e séries temporais.',
+aboutParagraph1: 'Sou bacharela em Estatística pela Universidade Federal do Rio Grande do Norte (UFRN), gosto de utilizar métodos estatísticos e ferramentas computacionais para investigar problemas e transformar dados em informação.',
+aboutParagraph2: 'Também gosto de me aventurar no mundo da IA, unindo minha criatividade aos recursos disponibilizados por essas ferramentas fantásticas.Você vai encontrar alguns dos meus projetos mais legais por aqui :)',
 contactEyebrow: 'VAMOS CONVERSAR?',
 contactTitle: 'Vamos transformar dados em novas possibilidades?',
 contactDescription: 'Estou aberta a oportunidades profissionais, projetos e conexões nas áreas de Estatística e Ciência de Dados.',
@@ -345,8 +304,8 @@ project3Title: 'Epidemiological data analysis',
 project3Description: 'Investigation of the association between exposure factors and cancer occurrence using descriptive analysis and logistic regression.',
 aboutEyebrow: 'A LITTLE ABOUT ME',
 aboutTitle: 'Data, knowledge and curiosity.',
-aboutParagraph1: 'I hold a degree in Statistics from the Federal University of Rio Grande do Norte (UFRN), with an interest in using statistical methods and computational tools to investigate problems and transform data into information.',
-aboutParagraph2: 'I have experience in data analysis and biostatistics, as well as knowledge of programming and statistical modeling. I aim to deepen my studies in Data Science, Machine Learning and time series.',
+aboutParagraph1: 'I hold a B.Sc degree in Statistics from the Federal University of Rio Grande do Norte (UFRN). I enjoy using statistical methods and computational tools to investigate problems and turn data into insights.',
+aboutParagraph2: 'I also like to explore the world of AI, combining my creativity with the capabilities of these amazing tools.You will find some of my coolest projects here :)',
 contactEyebrow: "LET'S TALK?",
 contactTitle: 'Shall we turn data into new possibilities?',
 contactDescription: 'I am open to professional opportunities, projects and connections in Statistics and Data Science.',
